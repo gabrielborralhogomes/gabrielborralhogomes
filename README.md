@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Ola+e+seja+bem-vindo!;Meu+nome+e+Gabriel+Borralho+e+tenho+28+anos.;Atuo+com+Ciencia+de+Dados+e+Automacao+de+Processos.&color=87CEEB)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&width=600&duration=4000&pause=1000&lines=Ola+e+seja+bem-vindo!;Meu+nome+e+Gabriel+Borralho.;Tenho+28+anos.;Atuo+com+Ciencia+de+Dados+e+Automacao+de+Processos.)](https://git.io/typing-svg)
 
 ### Main skills: 
 
