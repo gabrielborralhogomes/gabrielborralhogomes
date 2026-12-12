@@ -56,7 +56,7 @@ Em empresas reais, isso significou ~10 processos críticos automatizados, 40% me
   </tr>
 </table>
 
-<sub>Também: <a href="https://github.com/gabrielborralhogomes/automacao-de-CRM">Automação de CRM usando n8n</a> ·<a href="https://github.com/gabrielborralhogomes/Predicao-de-Morte-Neonatal-no-Maranhao-utilizando-Aprendizado-de-Maquina">Predição de mortalidade neonatal no Maranhão</a> · <a href="https://github.com/gabrielborralhogomes/Detecccao-de-Fraude-em-Transacoes-de-Cartao-de-Credito">Detecção de fraude em cartão de crédito</a></sub> 
+<sub>Também: <a href="https://github.com/gabrielborralhogomes/automacao-de-CRM">Automação de CRM usando n8n</a> · <a href="https://github.com/gabrielborralhogomes/Predicao-de-Morte-Neonatal-no-Maranhao-utilizando-Aprendizado-de-Maquina">Predição de mortalidade neonatal no Maranhão</a> · <a href="https://github.com/gabrielborralhogomes/Detecccao-de-Fraude-em-Transacoes-de-Cartao-de-Credito">Detecção de fraude em cartão de crédito</a></sub> 
 
 <br>
 
