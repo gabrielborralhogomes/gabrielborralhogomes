@@ -3,7 +3,7 @@ Desenvolvedor **RPA** e engenheiro de **IA**, formado em Ciência da Computaçã
 Transformo processos manuais e repetitivos em sistemas que rodam sozinhos. Construo:
 
 - **Automações end-to-end** (RPA, Python, n8n, UiPath) integradas a ERPs, sistemas legados e APIs
-- **Agentes de IA** multi-provider (GPT-4o, Claude, Gemini, Groq, Ollama), com tool calling, fallback entre modelos e execução autônoma
+- **Agentes de IA** multi-provider (GPT, Claude e Gemini), com tool calling, fallback entre modelos e execução autônoma
 - **Processamento inteligente de documentos**: leitura e estruturação de PDFs, planilhas e laudos com IA generativa e visão computacional
 - **Backends e plataformas SaaS** com FastAPI, PostgreSQL e arquitetura multi-tenant
 
