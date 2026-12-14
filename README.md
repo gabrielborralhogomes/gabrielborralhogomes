@@ -1,6 +1,6 @@
 ## Desenvolvedor **RPA** e Engenheiro de **IA**
 
-Formado em Ciência da Computação pela **UFMA**, em São Luís (MA), e certificação em Cientista de Dados pela EBAC. Transformo processos manuais e repetitivos em sistemas que rodam sozinhos. Construo:
+Formado em Ciência da Computação pela **UFMA**, em São Luís (MA), e certificado em Cientista de Dados pela **EBAC**. Transformo processos manuais e repetitivos em sistemas que rodam sozinhos. Construo:
 
 - **Automações end-to-end** (RPA, Python, n8n, UiPath) integradas a ERPs, sistemas legados e APIs
 - **Agentes de IA** multi-provider (GPT, Claude e Gemini), com tool calling, fallback entre modelos e execução autônoma
