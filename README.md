@@ -1,6 +1,6 @@
-Desenvolvedor **RPA** e engenheiro de **IA**, formado em Ciência da Computação pela **UFMA**, em São Luís (MA).
+## Desenvolvedor **RPA** e Engenheiro de **IA**
 
-Transformo processos manuais e repetitivos em sistemas que rodam sozinhos. Construo:
+Formado em Ciência da Computação pela **UFMA**, em São Luís (MA). Transformo processos manuais e repetitivos em sistemas que rodam sozinhos. Construo:
 
 - **Automações end-to-end** (RPA, Python, n8n, UiPath) integradas a ERPs, sistemas legados e APIs
 - **Agentes de IA** multi-provider (GPT, Claude e Gemini), com tool calling, fallback entre modelos e execução autônoma
