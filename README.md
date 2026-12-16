@@ -32,8 +32,8 @@ Em empresas reais, isso significou ~10 processos críticos automatizados, 40% me
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/gabrielborralhogomes/autonomous-ai-agent"><b>AI Agent Platform</b></a><br>
-      <sub>Plataforma de agentes de IA multi-provider (GPT-4o, Claude, Gemini, Groq, Ollama) com fallback automático entre modelos, arquitetura Plan-and-Execute e Tool Calling para workflows autônomos. Inclui automação web/desktop, processamento multimodal e integração via APIs REST.</sub><br><br>
+      <a href="https://github.com/gabrielborralhogomes/autonomous-ai-agent"><b>Autonomous AI Agent</b></a><br>
+      <sub>Agente de IA multi-provider (GPT-4o, Claude, Gemini, Groq, Ollama) com fallback automático entre modelos, arquitetura Plan-and-Execute e Tool Calling para workflows autônomos. Inclui automação web/desktop, processamento multimodal e integração via APIs REST.</sub><br><br>
       <code>Python</code> <code>LLMs</code> <code>Tool Calling</code> <code>REST</code> <code>SQL</code>
     </td>
     <td width="50%" valign="top">
